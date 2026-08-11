@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Application Data (User Progress)
+data/french_words_to_learn.csv
+data/hindi_words_to_learn.csv
